@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101318" />
+  <title>Flip 7 Scorekeeper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">Flip 7</p>
+      <h1>Scorekeeper</h1>
+      <p class="subtitle">Players, round scores, totals. Nothing clever.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="players-heading">
+      <div class="section-title">
+        <h2 id="players-heading">Players</h2>
+        <button id="reset" class="ghost danger" type="button">Reset</button>
+      </div>
+      <form id="player-form" class="row-form">
+        <label class="sr-only" for="player-name">Player name</label>
+        <input id="player-name" autocomplete="off" placeholder="Player name" required />
+        <button type="submit">Add</button>
+      </form>
+      <div id="players" class="chips" aria-live="polite"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="round-heading">
+      <div class="section-title">
+        <h2 id="round-heading">Add round</h2>
+        <button id="undo" class="ghost" type="button">Undo last</button>
+      </div>
+      <form id="round-form" class="round-form"></form>
+    </section>
+
+    <section class="panel" aria-labelledby="totals-heading">
+      <h2 id="totals-heading">Totals</h2>
+      <ol id="totals" class="totals"></ol>
+    </section>
+
+    <section class="panel" aria-labelledby="history-heading">
+      <h2 id="history-heading">Rounds</h2>
+      <div id="history" class="history"></div>
+    </section>
+  </main>
+
+  <script src="scorekeeper.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

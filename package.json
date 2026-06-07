@@ -1,0 +1,10 @@
+{
+  "name": "flip7-scorekeeper",
+  "version": "1.0.0",
+  "description": "A tiny dependency-free web scorekeeper for Flip 7.",
+  "private": true,
+  "scripts": {
+    "test": "node scorekeeper.test.js"
+  },
+  "license": "MIT"
+}
